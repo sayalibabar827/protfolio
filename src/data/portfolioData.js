@@ -183,8 +183,8 @@ export const educationData = {
       degree: 'Bachelor of Technology in Computer Science and Engineering',
       institution: 'Tatyasaheb Kore Institute of Engineering and Technology, Warananagar',
       shortName: 'TKIET, Warananagar',
-      duration: '[Start Year – Expected Graduation Year]',
-      grade: '[CGPA / Percentage Placeholder]',
+      duration: '2025-2028',
+      grade: '8.38 CGPA',
       status: 'Pursuing',
       coursework: [
         'Data Structures & Algorithms',
@@ -208,7 +208,7 @@ export const leadershipData = {
       id: 'codebyte',
       role: 'Mentor',
       organization: 'CodeByte Coding Club',
-      period: '[Tenure / Year Placeholder]',
+      period: '6 Months',
       badge: 'Mentorship',
       description:
         'Guiding fellow students in programming fundamentals, problem-solving approaches, and collaborative coding practices through club sessions.',
@@ -221,7 +221,7 @@ export const leadershipData = {
       id: 'logicode',
       role: 'Member',
       organization: 'LogiCode Coding Club',
-      period: '[Tenure / Year Placeholder]',
+      period: '6 Months',
       badge: 'Active Member',
       description:
         'Participating in logic-building exercises, algorithmic discussions, and peer coding activities to sharpen analytical thinking.',
